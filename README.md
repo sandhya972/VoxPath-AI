@@ -26,16 +26,25 @@ The application integrates Gnani AI's speech technologies...
 ![Chat Interface](screenshots/chat-interface.png)
 
 ## ✨ Features
-## ✨ Features
 
+### ✅ Implemented
 - 🎤 Voice-based interaction
 - 💬 Text-based chat
 - 📝 Speech-to-text using Gnani Prisma v3.0
 - 🔊 Text-to-speech using Gnani Timbre v2.5
 - 🧠 Rule-based career response engine
-- 🔄 Conversation context for basic follow-up questions
+- 🔄 Basic conversation context
 - 🗑️ Reset conversation functionality
 - 🌐 Responsive web interface
+
+### 🚧 Under Development
+- Job & Internship Assistant
+- Skill Gap Analyzer
+- Preparation Roadmap
+- Interview Preparation
+- Coding Practice
+- Conversation History
+- Student Progress Tracking
 
 ## 🛠️ Technology Stack
 
