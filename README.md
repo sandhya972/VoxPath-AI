@@ -4,6 +4,28 @@ VoxPath AI is a career guidance application that allows students to interact wit
 
 The application integrates Gnani AI's speech technologies to convert spoken questions into text and generate spoken responses.
 
+# 🎙️ VoxPath AI – Your Voice-Powered Career Mentor
+
+VoxPath AI is a career guidance application...
+
+The application integrates Gnani AI's speech technologies...
+
+## 🌐 Live Demo
+
+[Open VoxPath AI](https://voxpath-ai-1.onrender.com/roadmap)
+
+## 📸 Application Screenshots
+
+### Dashboard
+![VoxPath Dashboard](screenshots/dashboard.png)
+
+### Career Mentor
+![Career Mentor](screenshots/career-mentor.png)
+
+### Chat Interface
+![Chat Interface](screenshots/chat-interface.png)
+
+## ✨ Features
 ## ✨ Features
 
 - 🎤 Voice-based interaction
@@ -58,8 +80,8 @@ Voxpath-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Voxpath-AI
+git clone https://github.com/sandhya972/VoxPath-AI.git
+cd VoxPath-AI
 ```
 
 ### 2. Create a virtual environment
